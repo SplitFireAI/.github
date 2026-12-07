@@ -6,7 +6,7 @@
 
 ## The SplitFire AI Agent
 
-A music assistant inside SplitFire AI, on iPhone, iPad, Mac, Android, Fire tablets, Windows and Linux:
+A music assistant inside SplitFire AI, for iPhone, iPad, Mac, Android, Fire tablets, Windows and Linux. Some stores [get it with their next update](#download-splitfire-ai). It can:
 
 - **Split by asking** (Mac): attach a song and ask for its stems. They show up in History.
 - **Ask about music**: theory, chords, keys and tempo, or have it analyze an audio file.
