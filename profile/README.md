@@ -13,6 +13,7 @@ Get SplitFire AI on your platform of choice:
 - <a href="https://apps.microsoft.com/detail/9ng2kn8zzl1m" title="Get SplitFire AI from the Microsoft Store">Microsoft Store</a> (Windows)
 - <a href="https://www.amazon.com/dp/B0HRNNBC7M" title="Get SplitFire AI from the Amazon Appstore">Amazon Appstore</a> (Fire tablets)
 - <a href="https://appgallery.huawei.com/app/C118848129" title="Get SplitFire AI on Huawei AppGallery">Huawei AppGallery</a> (Huawei phones)
+- <a href="https://global.app.mi.com/details?id=ai.splitfire.SplitFire" title="Get SplitFire AI on Xiaomi GetApps">Xiaomi GetApps</a> (Xiaomi phones)
 - <a href="https://snapcraft.io/splitfire-ai" title="Get SplitFire AI from the Snap Store">Snap Store</a> (Linux)
 
 ---
